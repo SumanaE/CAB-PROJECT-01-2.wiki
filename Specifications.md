@@ -31,5 +31,5 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 [PowerPoint](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2a/Fleet%20Vehicle%20Management.pdf)
 
 # Stage IIb Final Draft Documentation:
-[Final Draft](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/ACC%2BCSC%20Fleet%20Management%20Project%20Specifications.pdf)
+[doc 2a](https://github.com/TCNJ-degoodj/cab-project-01-2/tree/main/doc/2a)
 
