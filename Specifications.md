@@ -24,9 +24,23 @@ For each portion of our project, we will be uploading our information to the ope
 ##  Technology and Concepts
 For the Fleet Vehicle Management project, some of the database concepts that will be used are Entity-Relationship diagrams. An ER diagram is a visual representation that displays the relationships between several entities, also known as tables, in the database. Each entity has specific characteristics, known as attributes, that will store the information about a particular entity. For instance, in our project, a vehicle is an entity; the attributes are color, license number, manufacturing date, etc., An ERD diagram tool- Lucidchart, will be used to construct the ER diagrams to showcase the design of our database application. Also, PostgreSQL database will serve as a platform to write SQL queries. With the use of these queries, data stored in the database can be accessed and manipulated with the use of SQL commands as per the requirements. As for the implementation of the web-based interface, the Python programming language will be used to integrate all the SQL queries into user-interface. As the sample Flask code is already being provided, we will use it as a sample to write the Python programming language to develop the web application.
 
-# Doc/2a subfolder link:
-[doc 2a](https://github.com/TCNJ-degoodj/cab-project-01-2/tree/main/doc/2a)
+# Stage IIa Initial Draft link:
+[initial draft](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2a/ACC%2BCSC%20Fleet%20Management%20Project.pdf)
 
-# Doc/2b subfolder link:
-[doc 2b](https://github.com/TCNJ-degoodj/cab-project-01-2/tree/main/doc/2b)
+# Stage IIa PowerPoint link:
+[Powerpoint](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2a/Fleet%20Vehicle%20Management.pdf)
+
+# Stage IIb Final Draft link:
+[Final Draft](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/ACC%2BCSC%20Fleet%20Management%20Project%20Specifications.pdf)
+
+# Stage IIb QuadChart link:
+[QuadChart](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/QuadChart.png)
+
+# User Access Diagram link:
+[User Access](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/User%20Access%20Diagram.png)
+
+# Admin Access Diagram link:
+[Admin Access](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/Admin%20Access%20Diagram.png)
+
+
 
