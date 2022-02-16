@@ -1,1 +1,5 @@
-Someone needs to format the specifications document and put it here!
+Description of the Fleet Vehicle Management Project
+
+# Problem Statement
+The College of New Jersey has a goal of becoming Net Zero by 2040 and it is our goal to alter the fleet vehicle management in order to help the college get closer to its goal. To become Net Zero, the college must completely negate the amount of greenhouse gasses produced. While 2040 may seem a long way out, in reality if TCNJ would like to achieve their goals of becoming Net Zero in 2040, actions must be taken soon. The College of New Jersey has over 100 fleet vehicles in operation that are used around campus to support its staff. Some of the uses of the vehicles include maintenance vehicles for the TCNJ maintenance crew, police cars, vans for athletic teams, as well as golf carts that are used by different organizations and events on campus. Since most of these vehicles are engine powered and are fueled by gasoline, this can add up to a lot of money being spent on operating these vehicles. Not only that, but these vehicles are contributing to TCNJ’s greenhouse gas emissions. Our proposal to change this is to build a model that allows the user to compare and contrast the differences between vehicles in the model to determine what the overall effects of the change would have on the fleet vehicles. 
+
