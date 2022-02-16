@@ -28,5 +28,5 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 [doc 2a](https://github.com/TCNJ-degoodj/cab-project-01-2/tree/main/doc/2a)
 
 # Doc/2b subfolder link:
-[doc/2b](https://github.com/TCNJ-degoodj/cab-project-01-2/tree/main/doc/2b)
+[doc 2b](https://github.com/TCNJ-degoodj/cab-project-01-2/tree/main/doc/2b)
 
