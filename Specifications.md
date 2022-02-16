@@ -30,11 +30,14 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 # Stage IIa PowerPoint link:
 [Powerpoint](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2a/Fleet%20Vehicle%20Management.pdf)
 
+# Stage IIa QuadChart link:
+[QuadChart](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2a/Stage%20IIa%20QuadChart.png)
+
 # Stage IIb Final Draft link:
 [Final Draft](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/ACC%2BCSC%20Fleet%20Management%20Project%20Specifications.pdf)
 
 # Stage IIb QuadChart link:
-[QuadChart](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/QuadChart.png)
+[QuadChart](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/Stage%20IIb%20QuadChart.png)
 
 # Stage IIb User Access Diagram link:
 [User Access](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/User%20Access%20Diagram.png)
