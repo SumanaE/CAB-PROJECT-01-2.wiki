@@ -49,6 +49,7 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 [ER Diagram](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%203/Vehicle%20ER%20Diagram.pdf)
 
 # Stage III Relational Schema:
+[Schema](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%203/Database%20Schema.pdf)
 
 
 
