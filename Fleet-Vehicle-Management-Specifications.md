@@ -51,6 +51,9 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 # Stage III Relational Schema:
 [Schema](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%203/Database%20Schema.pdf)
 
+# Stage III Database Model:
+[Database Model](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%203/Database%20Model%20Document.pdf)
+
 
 
 
