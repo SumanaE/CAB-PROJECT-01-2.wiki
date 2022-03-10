@@ -54,6 +54,9 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 # Stage III Database Model:
 [Database Model](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%203/Database%20Model%20Document.pdf)
 
+# Mid-Semester Project Presentation:
+[Mid-Semester Powerpoint](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%203/ACC%2BCSC%20Mid%20Semester%20Project%20Presentation.pdf)
+
 
 
 
