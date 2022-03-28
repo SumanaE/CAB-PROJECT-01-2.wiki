@@ -60,5 +60,11 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 # Mid-Semester Report:
 [Report](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/Mid_Semester%20Work/ACC%2BCSC%20Mid%20Semester%20Project%20Report.pdf)
 
+# BCNF Normalization
+[BCNF](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%204/BCNF%20.pdf)
+
+#Database Design
+
+
 
 
