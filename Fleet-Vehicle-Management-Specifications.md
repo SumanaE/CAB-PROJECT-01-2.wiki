@@ -64,7 +64,7 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 [BCNF](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%204/BCNF%20.pdf)
 
 #Database Design
-
+[Database Design Doc](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%204/Database%20Design.pdf)
 
 
 
