@@ -63,10 +63,10 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 # BCNF Normalization
 [BCNF](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%204/BCNF%20.pdf)
 
-#Database Design
+# Database Design
 [Database Design Doc](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%204/Database%20Design.pdf)
 
-#Stage 5a
+# Stage 5a
 [Table Creation](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/Stage%205a/Code%20for%20Tables.pdf)
 
 
