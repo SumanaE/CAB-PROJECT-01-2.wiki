@@ -69,5 +69,7 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 # Stage 5a
 [Creating Tables](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/Stage%205a/SQLTables.pdf)
 
+[SQL Queries](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/Stage%205a/SQLCommands.pdf)
+
 
 
