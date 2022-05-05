@@ -60,16 +60,27 @@ For the Fleet Vehicle Management project, some of the database concepts that wil
 # Mid-Semester Report:
 [Report](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/Mid_Semester%20Work/ACC%2BCSC%20Mid%20Semester%20Project%20Report.pdf)
 
-# BCNF Normalization
+# Stage 4 BCNF Normalization
 [BCNF](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%204/BCNF%20.pdf)
 
-# Database Design
+# stage 4 Database Design
 [Database Design Doc](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%204/Database%20Design.pdf)
 
-# Stage 5a
+# Stage 5A
 [Creating Tables](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/Stage%205a/SQLTables.pdf)
 
 [SQL Queries](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/Stage%205a/SQLCommands.pdf)
+
+# Stage 5B
+[App.py](https://github.com/SumanaE/CAB-PROJECT-01-2/blob/main/src/Stage%205B%20Final%20Draft%20of%20UI/app.py)
+
+[My-Form.html](https://github.com/SumanaE/CAB-PROJECT-01-2/blob/main/src/Stage%205B%20Final%20Draft%20of%20UI/templates/my-form.html)
+
+[My-Result.html](https://github.com/SumanaE/CAB-PROJECT-01-2/blob/main/src/Stage%205B%20Final%20Draft%20of%20UI/templates/my-result.html)
+
+# Stage 6
+[Final-PowerPoint-Presentation](https://github.com/SumanaE/CAB-PROJECT-01-2/tree/main/doc/Stage%206)
+
 
 
 
