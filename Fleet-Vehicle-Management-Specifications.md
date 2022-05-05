@@ -13,8 +13,6 @@ The desired end product is a database that uses the FIFO method to replace the o
 ##  Other Similar Systems / Approaches That Exist
 Colleges use many similar systems and there are other approaches that exist that are similar to ours. One method that some colleges use is a sort of GPS fleet tracking system. Fleet management software such as this ensures that vehicles are where they are supposed to be and serve their correct purpose. This is similar to our idea because we want to only use vehicles that are helping our campus and decrease the amount of money spent on maintenance. This idea prioritizes that vehicles are doing what they were purchased to do; however, our idea focuses more on reducing the number of fleet vehicles by retiring vehicles that were purchased before 2006. 
 Many college campuses have on site maintenance facilities to keep their fleet vehicles running properly. Smart maintenance is something that is becoming more popular. Features such as Zubie Smart Maintenance allow fleet managers to track vehicles, schedule maintenance, and pay for maintenance and vehicle expenses. This helps keep track of each vehicle’s service requirements. There already is an existing system for fleet vehicle management at TCNJ. They have started to utilize golf carts more and the fleet vehicle excel illustrates that TCNJ has future plans to buy more electric vehicles. Our module will add to this by retiring vehicles that were purchased prior to 2006 and overall reducing the number of fleet vehicles at TCNJ.
-##  Possible Alternate Applications
-With our approach, it is suggested that when it is time to replace vehicles, it is done so by electric vehicles. This would include cars, trucks, and even golf carts.  It is believed that while there may be an initial cost at hand, this would lead to cost-efficiency and more sustainability in the future. The creation of this database will allow for TCNJ to use the same techniques when trying to determine what else at the college needs to be replaced.  This could range from a variety of items such as technology, buildings, classroom materials, etc.
 ##  Performance
 The database will contain the records of every fleet vehicle used by TCNJ. The GUI will have boxes to fill out the year, make, and model of the new vehicle being added to the fleet. The database will suggest the oldest vehicle on file to be replaced, but the user will be able to choose any other vehicle in the fleet if need be. The database will also display statistics such as the percentage of electric vehicles in the fleet, as well as any other attributes found useful for improving TCNJ’s carbon footprint. Overall, the database will serve as easy access to information regarding the college’s fleet vehicles and how they affect the environment.
 ##  Security
@@ -24,61 +22,73 @@ For each portion of our project, we will be uploading our information to the ope
 ##  Technology and Concepts
 For the Fleet Vehicle Management project, some of the database concepts that will be used are Entity-Relationship diagrams. An ER diagram is a visual representation that displays the relationships between several entities, also known as tables, in the database. Each entity has specific characteristics, known as attributes, that will store the information about a particular entity. For instance, in our project, a vehicle is an entity; the attributes are color, license number, manufacturing date, etc., An ERD diagram tool- Lucidchart, will be used to construct the ER diagrams to showcase the design of our database application. Also, PostgreSQL database will serve as a platform to write SQL queries. With the use of these queries, data stored in the database can be accessed and manipulated with the use of SQL commands as per the requirements. As for the implementation of the web-based interface, the Python programming language will be used to integrate all the SQL queries into user-interface. As the sample Flask code is already being provided, we will use it as a sample to write the Python programming language to develop the web application.
 
-# Stage IIa Initial Draft link:
+## User-Interface
+UI uses dropdown menu option to allow the user to choose data and retrieve respective information
+![Screen Shot 2022-05-05 at 6 03 06 PM](https://user-images.githubusercontent.com/98782288/167032903-d1d21555-0dd5-4cb2-ab01-fe748b1d81b8.png)
+
+![Screen Shot 2022-05-05 at 6 03 51 PM](https://user-images.githubusercontent.com/98782288/167032949-acef57f6-1b95-4900-8ae8-4b18f75fd399.png)
+
+![Screen Shot 2022-05-05 at 6 04 19 PM](https://user-images.githubusercontent.com/98782288/167033007-29eac295-cdfe-45f6-967e-98422cde3f70.png)
+
+![Screen Shot 2022-05-05 at 6 04 44 PM](https://user-images.githubusercontent.com/98782288/167033040-de912db4-e8c0-4d8e-844a-c4a2b7388c12.png)
+
+![Screen Shot 2022-05-05 at 6 05 01 PM](https://user-images.githubusercontent.com/98782288/167033067-448a1423-02f4-4288-bcaf-d14112542827.png)
+
+## Stage IIa Initial Draft link:
 [initial draft](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2a/ACC%2BCSC%20Fleet%20Management%20Project.pdf)
 
-# Stage IIa PowerPoint link:
+## Stage IIa PowerPoint link:
 [Powerpoint](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2a/Fleet%20Vehicle%20Management.pdf)
 
-# Stage IIa QuadChart link:
+## Stage IIa QuadChart link:
 [QuadChart](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2a/Stage%20IIa%20QuadChart.png)
 
-# Stage IIb Final Draft link:
+## Stage IIb Final Draft link:
 [Final Draft](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/ACC%2BCSC%20Fleet%20Management%20Project%20Specifications.pdf)
 
-# Stage IIb QuadChart link:
+## Stage IIb QuadChart link:
 [QuadChart](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/Stage%20IIb%20QuadChart.png)
 
-# Stage IIb User Access Diagram link:
+## Stage IIb User Access Diagram link:
 [User Access](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/User%20Access%20Diagram.png)
 
-# Stage IIb Admin Access Diagram link:
+## Stage IIb Admin Access Diagram link:
 [Admin Access](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/2b/Admin%20Access%20Diagram.png)
 
-# Stage III Vehicle ER Diagram:
+## Stage III Vehicle ER Diagram:
 [ER Diagram](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%203/Vehicle%20ER%20Diagram.pdf)
 
-# Stage III Relational Schema:
+## Stage III Relational Schema:
 [Schema](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%203/Database%20Schema.pdf)
 
-# Stage III Database Model:
+## Stage III Database Model:
 [Database Model](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%203/Database%20Model%20Document.pdf)
 
-# Mid-Semester Project Presentation:
+## Mid-Semester Project Presentation:
 [Mid-Semester Powerpoint](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%203/ACC%2BCSC%20Mid%20Semester%20Project%20Presentation.pdf)
 
-# Mid-Semester Report:
+## Mid-Semester Report:
 [Report](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/Mid_Semester%20Work/ACC%2BCSC%20Mid%20Semester%20Project%20Report.pdf)
 
-# Stage 4 BCNF Normalization
+## Stage 4 BCNF Normalization
 [BCNF](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%204/BCNF%20.pdf)
 
-# stage 4 Database Design
+## stage 4 Database Design
 [Database Design Doc](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/doc%204/Database%20Design.pdf)
 
-# Stage 5A
+## Stage 5A
 [Creating Tables](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/Stage%205a/SQLTables.pdf)
 
 [SQL Queries](https://github.com/TCNJ-degoodj/cab-project-01-2/blob/main/doc/Stage%205a/SQLCommands.pdf)
 
-# Stage 5B
+## Stage 5B
 [App.py](https://github.com/SumanaE/CAB-PROJECT-01-2/blob/main/src/Stage%205B%20Final%20Draft%20of%20UI/app.py)
 
 [My-Form.html](https://github.com/SumanaE/CAB-PROJECT-01-2/blob/main/src/Stage%205B%20Final%20Draft%20of%20UI/templates/my-form.html)
 
 [My-Result.html](https://github.com/SumanaE/CAB-PROJECT-01-2/blob/main/src/Stage%205B%20Final%20Draft%20of%20UI/templates/my-result.html)
 
-# Stage 6
+## Stage 6
 [Final-PowerPoint-Presentation](https://github.com/SumanaE/CAB-PROJECT-01-2/tree/main/doc/Stage%206)
 
 
